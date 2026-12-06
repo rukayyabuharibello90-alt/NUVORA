@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "NUVORA",
+    "slug": "nuvora",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#080B12"
+    },
+    "android": {
+      "package": "com.nuvora.student",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.nuvora.student"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
